@@ -1,15 +1,26 @@
 # 1. Create
 
 ## 1.1 Create database
-
 ## 1.2 Create table
 
-# 2. Insert, Select, Update, Delete
+# 2. Queries
 
 ## 2.1 Insert
 ## 2.2 Select
 ## 2.3 Update
 ## 2.4 Delete
+
+# 3. Data Types
+
+# 4. Constraints
+
+# 5. Relationships
+
+# 6. Filtering & Ordering
+
+# 7. Joins
+
+# 8. Aggregations
 
 
 ---
