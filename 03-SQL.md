@@ -71,5 +71,46 @@ SELECT name, email FROM users;
 
 ## 2.3 Update
 
+Modifies existing rows.
+```sql
+-- Update a single row
+UPDATE users
+SET age = 29
+WHERE id = 1;
+
+-- Update multiple columns
+UPDATE users
+SET name = 'Alice S. Silva', email = 'alice.silva@example.com'
+WHERE id = 1;
+
+-- Update multiple rows matching a condition
+UPDATE users
+SET age = age + 1
+WHERE created_at < '2025-01-01';
+
+-- Update and return changed rows
+UPDATE users
+SET age = 30
+WHERE id = 1
+RETURNING *;
+```
+
 ## 2.4 Delete
+
+Removes rows from a table.
+
+```sql
+-- Delete a specific row
+DELETE FROM users WHERE id = 1;
+
+-- Delete rows matching a condition
+DELETE FROM users WHERE age < 18;
+
+-- Delete and return what was removed
+DELETE FROM users WHERE id = 2
+RETURNING *;
+
+-- Delete all rows (keeps table structure)
+TRUNCATE TABLE users;
+```
 
