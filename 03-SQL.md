@@ -19,3 +19,27 @@
 
 
 ---
+
+# 1. Create
+
+## 1.1 Create database
+
+## 1.2 Create table
+
+```sql
+CREATE TABLE users (
+    id SERIAL PRIMARY KEY,
+    name VARCHAR(100) NOT NULL,
+    email VARCHAR(255) UNIQUE NOT NULL,
+    age INTEGER,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+```
+
+# 2. Insert, Select, Update, Delete
+
+## 2.1 Insert
+## 2.2 Select
+## 2.3 Update
+## 2.4 Delete
+
