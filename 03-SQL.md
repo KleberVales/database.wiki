@@ -47,7 +47,7 @@ CREATE TABLE users (
 );
 ```
 
-# 2. Insert, Select, Update, Delete
+# 2. Queue
 
 ## 2.1 Insert
 
